@@ -22,6 +22,7 @@ git submodule deinit -f libs-back
 rm -rf .git/modules/libs-back
 git rm -f libs-back
 git commit -m "Removed old libs-back submodule"
+```
 
 ## Add a submodule
 
