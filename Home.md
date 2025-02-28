@@ -1,6 +1,6 @@
 Welcome to the system wiki!
 
-## Procedure to update all git sub-modules to latest versions
+## Procedure to update all git submodules to latest versions
 
 **DELETE YOUR REPO AND START FRESH DO NOT ATTEMPT TO BUILD BEFORE DOING THIS!!**
 
