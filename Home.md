@@ -26,7 +26,7 @@ git commit -m "Removed old libs-back submodule"
 
 ## Add a submodule
 
-** It is very important to use https here so others can clone the project **
+**It is very important to use https here so others can clone the project**
 
 ```
 git submodule add https://github.com/gershwin-os/libs-back.git
